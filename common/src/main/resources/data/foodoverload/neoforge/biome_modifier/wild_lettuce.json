@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#foodoverload:has_wild_lettuce",
+  "features": "foodoverload:wild_lettuce",
+  "step": "vegetal_decoration"
+}

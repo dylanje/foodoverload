@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "foodoverload_test",
+  "version": "1.0.0",
+  "name": "Food Overload Tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "com.sleepydylon.foodoverload.test.KitchenClientGameTest"
+    ]
+  },
+  "depends": {
+    "foodoverload": "*"
+  }
+}

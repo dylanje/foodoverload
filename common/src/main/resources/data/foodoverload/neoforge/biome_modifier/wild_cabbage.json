@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#foodoverload:has_wild_cabbage",
+  "features": "foodoverload:wild_cabbage",
+  "step": "vegetal_decoration"
+}

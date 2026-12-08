@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Fabric Client",
+      "request": "attach",
+      "hostName": "127.0.0.1",
+      "port": 5005,
+      "projectName": "fabric",
+      "preLaunchTask": "Fabric Client (Gradle)",
+      "postDebugTask": "Stop Fabric Client"
+    },
+    {
+      "type": "java",
+      "name": "NeoForge Client",
+      "request": "attach",
+      "hostName": "127.0.0.1",
+      "port": 5005,
+      "projectName": "neoforge",
+      "preLaunchTask": "NeoForge Client (Gradle)",
+      "postDebugTask": "Stop NeoForge Client"
+    }
+  ]
+}

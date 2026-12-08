@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "foodoverload:cabinet",
+    "foodoverload:fridge",
+    "foodoverload:stove",
+    "foodoverload:cutting_board"
+  ]
+}

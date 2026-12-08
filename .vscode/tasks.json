@@ -1,0 +1,61 @@
+{
+  // F5 runs the game through Gradle (the same build `gradlew build` makes) and attaches the debugger.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build both jars",
+      "type": "shell",
+      "command": ".\\gradlew.bat build",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Fabric Client (Gradle)",
+      "type": "shell",
+      "command": ".\\gradlew.bat :fabric:runClient --debug-jvm",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "gradle-run",
+        "pattern": { "regexp": "^__never_matches__$" },
+        "background": {
+          "activeBegin": true,
+          "beginsPattern": "^.",
+          "endsPattern": "Listening for transport dt_socket at address"
+        }
+      }
+    },
+    {
+      "label": "NeoForge Client (Gradle)",
+      "type": "shell",
+      "command": ".\\gradlew.bat :neoforge:runClient --debug-jvm",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "gradle-run",
+        "pattern": { "regexp": "^__never_matches__$" },
+        "background": {
+          "activeBegin": true,
+          "beginsPattern": "^.",
+          "endsPattern": "Listening for transport dt_socket at address"
+        }
+      }
+    },
+    {
+      "label": "Stop Fabric Client",
+      "type": "shell",
+      "command": "echo ${input:stopFabric}",
+      "presentation": { "reveal": "never", "close": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Stop NeoForge Client",
+      "type": "shell",
+      "command": "echo ${input:stopNeoForge}",
+      "presentation": { "reveal": "never", "close": true },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    { "id": "stopFabric", "type": "command", "command": "workbench.action.tasks.terminate", "args": "Fabric Client (Gradle)" },
+    { "id": "stopNeoForge", "type": "command", "command": "workbench.action.tasks.terminate", "args": "NeoForge Client (Gradle)" }
+  ]
+}

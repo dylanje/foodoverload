@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "foodoverload:tomato_crop",
+    "foodoverload:lettuce_crop",
+    "foodoverload:onion_crop",
+    "foodoverload:garlic_crop",
+    "foodoverload:cabbage_crop",
+    "foodoverload:bell_pepper_crop",
+    "foodoverload:chili_pepper_crop",
+    "foodoverload:peppercorn_crop",
+    "foodoverload:strawberry_crop",
+    "foodoverload:rice_crop"
+  ]
+}

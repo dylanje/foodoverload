@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "#c:crops/tomato",
+    "#c:crops/lettuce",
+    "#c:crops/onion",
+    "#c:crops/garlic",
+    "#c:crops/cabbage",
+    "#c:crops/bell_pepper",
+    "#c:crops/chili_pepper",
+    "#c:crops/peppercorn",
+    "#c:crops/strawberry",
+    "#c:crops/rice"
+  ]
+}

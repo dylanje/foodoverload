@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#foodoverload:has_wild_rice",
+  "features": "foodoverload:wild_rice",
+  "step": "vegetal_decoration"
+}

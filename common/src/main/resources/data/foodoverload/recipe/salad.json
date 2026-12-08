@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:crops/lettuce",
+    "#c:crops/tomato",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodoverload:salad"
+  }
+}

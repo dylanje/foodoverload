@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#foodoverload:has_wild_chili_pepper",
+  "features": "foodoverload:wild_chili_pepper",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "foodoverload:lettuce",
+    "foodoverload:garlic",
+    "foodoverload:tomato",
+    "foodoverload:bell_pepper",
+    "foodoverload:onion",
+    "foodoverload:chili_pepper",
+    "foodoverload:cabbage"
+  ]
+}

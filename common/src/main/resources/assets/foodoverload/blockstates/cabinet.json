@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,open=false": {
+      "model": "foodoverload:block/cabinet"
+    },
+    "facing=north,open=true": {
+      "model": "foodoverload:block/cabinet"
+    },
+    "facing=east,open=false": {
+      "model": "foodoverload:block/cabinet",
+      "y": 90
+    },
+    "facing=east,open=true": {
+      "model": "foodoverload:block/cabinet",
+      "y": 90
+    },
+    "facing=south,open=false": {
+      "model": "foodoverload:block/cabinet",
+      "y": 180
+    },
+    "facing=south,open=true": {
+      "model": "foodoverload:block/cabinet",
+      "y": 180
+    },
+    "facing=west,open=false": {
+      "model": "foodoverload:block/cabinet",
+      "y": 270
+    },
+    "facing=west,open=true": {
+      "model": "foodoverload:block/cabinet",
+      "y": 270
+    }
+  }
+}

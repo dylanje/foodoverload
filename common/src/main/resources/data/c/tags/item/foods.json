@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "foodoverload:fried_egg",
+    "foodoverload:omelette",
+    "foodoverload:fries",
+    "foodoverload:pepper_steak",
+    "foodoverload:cooked_rice",
+    "foodoverload:salad",
+    "foodoverload:blt",
+    "foodoverload:potato_slices",
+    "#c:foods/vegetable",
+    "#c:foods/berry",
+    "#c:foods/raw_meat",
+    "#c:foods/cooked_meat",
+    "#c:foods/soup"
+  ]
+}

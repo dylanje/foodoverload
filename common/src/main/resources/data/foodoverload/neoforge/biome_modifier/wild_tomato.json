@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#foodoverload:has_wild_tomato",
+  "features": "foodoverload:wild_tomato",
+  "step": "vegetal_decoration"
+}

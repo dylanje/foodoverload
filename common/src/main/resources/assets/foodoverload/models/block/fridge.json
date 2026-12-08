@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "foodoverload:block/fridge_front",
+    "side": "foodoverload:block/fridge_side",
+    "top": "foodoverload:block/fridge_top"
+  }
+}
